@@ -8,23 +8,21 @@ Conduct a full orchestra in six famous concert halls and open-air stages. The wh
 
 ## How to conduct
 
-The first time you play, a short rehearsal in the empty hall shows you everything. You can skip it, or run it again with **Learn how**.
+Pick a piece and press **Conduct**. Three signs are all you need:
 
-**Easy** (the default): the orchestra keeps time and you shape the sound.
+- **Click the glowing players.** They wait for you, then start to play.
+- **Raise the baton** (mouse up): the orchestra plays louder.
+- **Lower the baton** (mouse down): they play softer.
 
-- **Move up or down:** louder or softer. Keep the red dot on the gold line.
-- **Click, tap or Space:** when a ring reaches the dot. That brings the players in.
-- **Move left or right:** look around.
+Before the music, the orchestra stands as you walk on, you bow to the audience and tap your baton on the music stand. Click to skip it.
 
-**Assisted** and **Full control:** you beat the time yourself.
+The card at the top always says what to do next, and why. Every sign you give lights up a dot. Light enough of them and the audience stands up for you.
 
-- **Mouse or finger:** the baton. Every downstroke is one beat.
-- **Size of the gesture:** how loud the orchestra plays.
-- **Left or right button, Q or E:** reach out with that hand to cue a section or a soloist.
+Choose **Conductor’s view** or **Outside view** above the Conduct button, and switch at any moment with the button at the top right or the **C** key. **Settings** has four outside cameras.
 
-**Listen:** the maestro conducts for you.
+Moving left or right looks around. **Just listen** lets the maestro conduct. To beat the time yourself, open **Settings** and change **How you conduct**.
 
-In every mode, **C, V, L** change the camera, venue and light, and **Esc** pauses.
+In every mode, **C, V, L** change the view, venue and light, and **Esc** pauses.
 
 ## Music
 
